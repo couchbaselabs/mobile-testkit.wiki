@@ -1,4 +1,6 @@
-## Method 1: Copy your key inside the docker container
+## Method 1: Copy your host ssh key into the docker container
+
+This assumes that you have a key on your host called `id_rsa` which corresponds to the AWS key you used to kick off the cluster.
 
 ### In the docker container:
 
