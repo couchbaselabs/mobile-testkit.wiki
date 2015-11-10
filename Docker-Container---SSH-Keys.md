@@ -34,6 +34,8 @@ $ ssh-add ~/.ssh/id_rsa_tleyden
 
 ### Verify SSH key
 
+**From the container**
+
 Find one of the hostnames from the AWS console and then ssh into it with the `centos` user:
 
 ```
