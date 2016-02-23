@@ -9,6 +9,13 @@ First you will need to [install docker](https://docs.docker.com/mac/step_one/).
 $ docker run -ti tleyden5iwx/sync-gateway-testcluster /bin/bash
 ```
 
+## Upgrade ansible
+
+```shell
+$ docker exec -ti <container-id> bash
+# pip uninstall ansible && pip install ansible
+```
+
 ## Follow README steps
 
 Start with the **Clone Repo** step
